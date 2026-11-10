@@ -67,3 +67,8 @@ Behoben im selben Review: Weiter/Zurück während einer Pause verrechneten die
 Pausendauer doppelt (Position sprang nach dem Fortsetzen), und der Verlauf
 speichert jetzt die echte Trainingszeit ohne Pausen statt der Timer-Position
 (Überspringen des Aufwärmens zählt also nicht mehr als 5 Min Training).
+
+
+v1.3 (code 8, 2026-11-10), Ergebnis der Code-Durchsicht: Der AudioContext wird beim Zurueckkehren in die App geweckt (nach Anruf/App-Wechsel blieben die Signaltoene sonst stumm). Release-APK liegt in `apk-builder\out`. Neu gebaut mit dem
+apk-builder-Template vom selben Tag (Renderer-Absturz beendet die App nicht mehr).
+Am Geraet noch nicht getestet.
