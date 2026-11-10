@@ -497,6 +497,9 @@
   document.addEventListener('visibilitychange', function () {
     if (document.visibilityState === 'visible' && state.screen === 'running' && !state.sessionEnded) {
       requestWakeLock();
+      // Nach Anruf/App-Wechsel kann der AudioContext suspendiert sein -
+      // ohne resume() blieben die Signaltoene fuer den Rest stumm.
+      if (audioCtx && audioCtx.state !== 'running') { try { audioCtx.resume(); } catch (e) {} }
     }
   });
 
