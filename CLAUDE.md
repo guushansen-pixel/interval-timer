@@ -1,5 +1,9 @@
 # IntervalTimer
 
+> **Stillgelegt (2026-12-05), nur noch Archiv.** Der Intervall-Timer lebt seit Gym-Coach v1.8 in [gym-coach](../gym-coach) als Bereich „Cardio“.
+> Auf dem Pixel war er schon nicht mehr installiert.
+> Nicht weiterentwickeln.
+
 Offline Android-App (Intervall-Timer fürs Radtraining), reine Web-App in
 einer Datei, die per [apk-builder](../apk-builder) zur APK wird. Details zu
 Programmen, Datenmodell, Timer-Engine, Audio/Vibration/Wake-Lock stehen in
